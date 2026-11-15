@@ -41,7 +41,7 @@ We evaluated **58 live multi-cloud AI model and Level Playbook arms** across **2
 
 | Table / Config | Rows | Description | Canonical Page |
 |---|---|---|---|
-| `leaderboard` | 58 | 58 live AI model and Level Playbook runs across 924 core SMB close checks & 5,923 full-vault RLVR checks | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
+| `leaderboard` | 68 | 58 live AI model and Level Playbook runs across 924 core SMB close checks & 5,923 full-vault RLVR checks | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `task_capabilities` | 13 | 13 bookkeeping, accrual-close, CFO, and browser-use task capability breakdowns | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `cli_harness_benchmark` | 6 | 6 receipt-verified multi-file CLI runs evaluated across 16 close checks | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `browser_use_regimes` | 3 | 3 browser automation regimes across 14 portals x 6 reliability gates (84 trials) | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
