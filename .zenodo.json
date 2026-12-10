@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "LevelBench-100 (v5.0.0): AI Accounting, Fractional CFO & Operations Benchmark",
-  "description": "LevelBench-100 (v5.0): AI Accounting, Fractional CFO & Operations Benchmark (58 AI model runs incl. Gemini 4 Carbon, 40 SMB close case studies, 36 AI accounting mistakes). Non-commercial evaluation only; contact sam@levelcfo.com for commercial use.",
+  "description": "LevelBench-100 (v5.0): AI Accounting, Fractional CFO & Multi-ERP Month-End Close Benchmark (74 multi-cloud runs + 10-model SII pilot, 40 SMB case studies, 5 multi-ERP teasers, 36 AI mistakes). Non-commercial only; contact sam@levelcfo.com.",
   "creators": [
     {
       "name": "Yang, Sam",

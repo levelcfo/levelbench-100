@@ -17,7 +17,7 @@ Release: **5.0.0**
 
 ## Executive Summary: Can AI Close Real SMB Books?
 
-We evaluated **58 live multi-cloud AI model and Level Playbook arms** across **25 foundation, fast-worker, and open-weight models** (including Google Gemini 4 Carbon, Argon, GPT-6.1 Sol/Terra, GPT-6 Astra, Claude Sonnet/Haiku 5.5, Moonshot Kimi K3.1, Qwen 3 Next 80B, DeepSeek V3.2/R1, Llama 4 Maverick, and Mistral Large 3) on **60 anonymized SMB close worlds (122 tasks, 924 binary checks)** and our **374-world RLVR vault (752 tasks, 5,923 binary checks)**, alongside **40 downloadable SMB close case studies** (84 close tasks, 588 binary rubric checks), **36 common AI accounting error patterns** (95 automated close guardrails), and **14 production accounting, payroll, and field-service portals** (84 portal-gate trials).
+We evaluated **74 live multi-cloud AI model and Level Playbook arms** across **25+ foundation, fast-worker, and open-weight models** (including Google Gemini 4 Neon/Carbon/Hydrogen/Argon, GPT-6.1 Sol/Terra, GPT-6 Astra, Claude Fable 5.2 / Sonnet 5.5 / Haiku 5.5, Moonshot Kimi K3.1 Pro, Qwen 4 / Qwen 3, DeepSeek V4.1 / V3.2, GLM 5.3, MiniMax M3.1, Llama 4 Maverick, and Mistral Large 3) on **60 anonymized SMB close worlds (122 tasks, 924 binary checks)**, our **374-world RLVR vault (752 tasks, 5,923 binary checks)**, and our **Multi-ERP Month-End Close SII Pilot** (10 closed & open-weights models across 10 Gold Frontier multi-system closes, with 5 zero-PII synthetic multi-ERP teasers open and 350 real anonymized client closes held strictly private).
 
 ### Headline Findings
 
@@ -41,16 +41,18 @@ We evaluated **58 live multi-cloud AI model and Level Playbook arms** across **2
 
 | Table / Config | Rows | Description | Canonical Page |
 |---|---|---|---|
-| `leaderboard` | 74 | 58 live AI model and Level Playbook runs across 924 core SMB close checks & 5,923 full-vault RLVR checks | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
+| `leaderboard` | 74 | 74 live AI model and Level Playbook runs across 924 core SMB close checks & 5,923 full-vault RLVR checks | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `task_capabilities` | 13 | 13 bookkeeping, accrual-close, CFO, and browser-use task capability breakdowns | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `cli_harness_benchmark` | 6 | 6 receipt-verified multi-file CLI runs evaluated across 16 close checks | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `browser_use_regimes` | 3 | 3 browser automation regimes across 14 portals x 6 reliability gates (84 trials) | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `browser_use_gates` | 6 | 6 browser reliability gates across 14 accounting, payroll & field-service portals | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
-| `ai_error_taxonomy` | 36 | 36 Common SMB AI Accounting, Fractional CFO & COO Mistakes across 95 close guardrails | [36 AI Accounting Mistakes](https://levelcfo.com/benchmarks/agentic-accounting/ai-error-taxonomy/) |
+| `ai_error_taxonomy` | 42 | 36 Common SMB AI Accounting, Fractional CFO & COO Mistakes across 95 close guardrails | [36 AI Accounting Mistakes](https://levelcfo.com/benchmarks/agentic-accounting/ai-error-taxonomy/) |
 | `smb_case_worlds` | 40 | 40 Anonymized Real-World SMB Client Close Case Studies (84 tasks, 588 binary rubric checks) | [40 SMB Close Case Studies](https://levelcfo.com/benchmarks/agentic-accounting/smb-case-worlds/) |
 | `workflows` | 12 | 12 SMB QuickBooks takeover, accrual-gap, and CFO workflows (100 binary checks) | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `evaluation_dimensions` | 5 | 5 core evaluation dimensions (Exact Math, Real Accrual Cutoffs, Hold & Ask, Subledger Matching, Board Deck Governance) | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `companyco_entities` | 4 | 4 anonymized SMB QuickBooks takeover entities with chart of accounts and onboarding handover memos | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
+| `month_end_close_sii_leaderboard` | 10 | 10-model, 8-provider Multi-ERP Month-End Close SII Pilot leaderboard (n=10: Gemini 4 Neon 4/10, open-weights Kimi K3.1 Pro tied Claude Fable 5.2 and Gemini 4 Carbon at 3/10 for 82% lower cost than Fable 5.2 and Carbon) | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
+| `month_end_close_sii_teasers` | 5 | 5 zero-PII synthetic multi-ERP close teaser packs (Trades, Healthcare, Retail POS, D2C 3PL, Construction WIP) while 350 real closes stay private | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
 
 ---
 

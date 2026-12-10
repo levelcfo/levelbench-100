@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you cite this dataset in non-commercial academic or operator research, please cite it as below. Commercial use requires a written license from sam@levelcfo.com."
 title: "LevelBench-100 (v5.0.0): AI Accounting, Fractional CFO & Operations Benchmark"
 abstract: >-
-  LevelBench-100 (v5.0): AI Accounting, Fractional CFO & Operations Benchmark (58 AI model runs incl. Gemini 4 Carbon, 40 SMB close case studies, 36 AI accounting mistakes). Non-commercial evaluation only; contact sam@levelcfo.com for commercial use.
+  LevelBench-100 (v5.0): AI Accounting, Fractional CFO & Multi-ERP Month-End Close Benchmark (74 multi-cloud runs + 10-model SII pilot, 40 SMB case studies, 5 multi-ERP teasers, 36 AI mistakes). Non-commercial only; contact sam@levelcfo.com.
 type: dataset
 version: "5.0.0"
 license: "other-nc"
