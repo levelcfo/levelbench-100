@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you cite this dataset in non-commercial academic or operator research, please cite it as below. Commercial use requires a written license from sam@levelcfo.com."
-title: "LevelBench-100 (v5.1.0): AI Accounting, Fractional CFO & Operations Benchmark"
+title: "LevelBench-100 (v5.2.0): AI Accounting, Fractional CFO & Operations Benchmark"
 abstract: >-
-  LevelBench (v5.1): Vendor-neutral AI Accounting & Multi-ERP Month-End Close Benchmark (13 raw models, 8 labs, 105 unseen SMB closes, 1,365 runs, 5 zero-PII synthetic teasers, 40 close cases). Non-commercial only; contact sam@levelcfo.com.
+  LevelBench (v5.2): Vendor-neutral AI Accounting & Multi-ERP Month-End Close Benchmark (15 raw models, 8 labs, 105 unseen SMB closes, 1,575 runs, 5 zero-PII synthetic teasers, 40 close cases). Non-commercial only; contact sam@levelcfo.com.
 type: dataset
-version: "5.1.0"
+version: "5.2.0"
 license: "other-nc"
 license-url: "https://levelcfo.com/data/benchmarks/cases/LICENSE_AND_IP_NOTICE.txt"
 url: "https://levelcfo.com/benchmarks/agentic-accounting/"

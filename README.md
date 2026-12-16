@@ -1,6 +1,6 @@
-# LevelBench (v5.1.0): AI Accounting & Multi-ERP Month-End Close Benchmark
+# LevelBench (v5.2.0): AI Accounting & Multi-ERP Month-End Close Benchmark
 
-**Vendor-neutral evaluation of 13 raw AI models across 8 AI labs on 105 unseen, anonymized US SMB month-end closes (1,365 live runs).** Top raw model (Claude Fable 5.2) passes **42.9%** (45/105); median raw model passes **35.2%**. Free for personal, CPA, and academic evaluation ([Non-Commercial License](https://levelcfo.com/data/benchmarks/cases/LICENSE_AND_IP_NOTICE.txt) | Commercial AI model training, fine-tuning, or redistribution requires a written license: **sam@levelcfo.com**).
+**Vendor-neutral evaluation of 15 raw AI models across 8 AI labs on 105 unseen, anonymized US SMB month-end closes (1,575 live runs).** Top raw model (Claude Fable 5.2) passes **42.9%** (45/105), closely followed by GPT-6.3 Astra at **41.9%** (44/105); median raw model passes **35.2%**. Free for personal, CPA, and academic evaluation ([Non-Commercial License](https://levelcfo.com/data/benchmarks/cases/LICENSE_AND_IP_NOTICE.txt) | Commercial AI model training, fine-tuning, or redistribution requires a written license: **sam@levelcfo.com**).
 
 - **Canonical Interactive Benchmark**: [https://levelcfo.com/benchmarks/agentic-accounting/](https://levelcfo.com/benchmarks/agentic-accounting/)
 - **Full Benchmark Deep-Dive Article**: [https://levelcfo.com/blog/levelbench-100-ai-accounting-cfo-benchmark/](https://levelcfo.com/blog/levelbench-100-ai-accounting-cfo-benchmark/)
@@ -10,23 +10,25 @@
 
 ---
 
-## Headline Results: 13 Raw AI Models Across 105 Unseen SMB Month-End Closes (1,365 Runs)
+## Headline Results: 15 Raw AI Models Across 105 Unseen SMB Month-End Closes (1,575 Runs)
 
 | Rank | Model | Provider | Ecosystem | Strict Full-Close Pass Rate | Cost / Close | Avg Time |
 |---|---|---|---|---:|---:|---:|
 | #1 | Claude Fable 5.2 | Anthropic | Closed Frontier | **42.9%** (45/105) | $0.1423 | 23.5s |
-| T-2 | Gemini 4 Hydrogen | Google | Closed Frontier | **39.0%** (41/105) | $0.0035 | 32.9s |
-| T-2 | Gemini 4 Neon | Google | Closed Frontier | **39.0%** (41/105) | $0.0101 | 77.0s |
-| #4 | Gemini 4 Carbon | Google | Closed Frontier | **38.1%** (40/105) | $0.0172 | 101.7s |
-| T-5 | Claude Opus 5.5 | Anthropic | Closed Frontier | **36.2%** (38/105) | $0.0879 | 22.0s |
-| T-5 | GPT-6.2 Sol | OpenAI | Closed Frontier | **36.2%** (38/105) | $0.0098 | 8.0s |
-| T-7 | GPT-6.2 Astra | OpenAI | Closed Frontier | **35.2%** (37/105) | $0.0133 | 8.5s |
-| T-7 | Kimi K3.1 Pro | Moonshot AI | Open-Weights | **35.2%** (37/105) | $0.0170 | 92.7s |
-| #9 | Inkling 2 Small | Thinking Machines | Open-Weights | **27.6%** (29/105) | $0.0087 | 17.2s |
-| T-10 | Qwen 4 35B A3B | Alibaba | Open-Weights | **24.8%** (26/105) | $0.0043 | 29.3s |
-| T-10 | DeepSeek V4.1 Flash 1017 | DeepSeek | Open-Weights | **24.8%** (26/105) | $0.0023 | 28.8s |
-| #12 | DeepSeek V4.1 Flash | DeepSeek | Open-Weights | **19.0%** (20/105) | $0.0025 | 30.5s |
-| #13 | GLM 5.3 | Z.ai | Open-Weights | **6.7%** (7/105) | $0.0099 | 43.1s |
+| #2 | GPT-6.3 Astra | OpenAI | Closed Frontier | **41.9%** (44/105) | $0.0185 | 14.6s |
+| T-3 | Gemini 4 Hydrogen | Google | Closed Frontier | **39.0%** (41/105) | $0.0035 | 32.9s |
+| T-3 | Gemini 4 Neon | Google | Closed Frontier | **39.0%** (41/105) | $0.0101 | 77.0s |
+| #5 | Gemini 4 Carbon | Google | Closed Frontier | **38.1%** (40/105) | $0.0172 | 101.7s |
+| T-6 | Claude Opus 5.5 | Anthropic | Closed Frontier | **36.2%** (38/105) | $0.0879 | 22.0s |
+| T-6 | GPT-6.2 Sol | OpenAI | Closed Frontier | **36.2%** (38/105) | $0.0098 | 8.0s |
+| T-8 | GPT-6.2 Astra | OpenAI | Closed Frontier | **35.2%** (37/105) | $0.0133 | 8.5s |
+| T-8 | Kimi K3.1 Pro | Moonshot AI | Open-Weights | **35.2%** (37/105) | $0.0170 | 92.7s |
+| #10 | DeepSeek V4.1 Flash 1214 | DeepSeek | Open-Weights | **31.4%** (33/105) | $0.0021 | 23.5s |
+| #11 | Inkling 2 Small | Thinking Machines | Open-Weights | **27.6%** (29/105) | $0.0087 | 17.2s |
+| T-12 | Qwen 4 35B A3B | Alibaba | Open-Weights | **24.8%** (26/105) | $0.0043 | 29.3s |
+| T-12 | DeepSeek V4.1 Flash 1017 | DeepSeek | Open-Weights | **24.8%** (26/105) | $0.0023 | 28.8s |
+| #14 | DeepSeek V4.1 Flash | DeepSeek | Open-Weights | **19.0%** (20/105) | $0.0025 | 30.5s |
+| #15 | GLM 5.3 | Z.ai | Open-Weights | **6.7%** (7/105) | $0.0099 | 43.1s |
 
 ### Methodology Flow (Deterministic 3-Gate Grading)
 
@@ -61,7 +63,7 @@ Public rankings above measure raw third-party models only. In client production,
 | `workflows` | 12 | 12 SMB QuickBooks takeover, accrual-gap, and CFO workflows (100 binary checks) | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `evaluation_dimensions` | 5 | 5 core evaluation dimensions (Exact Math, Real Accrual Cutoffs, Hold & Ask, Subledger Matching, Board Deck Governance) | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `companyco_entities` | 4 | 4 anonymized SMB QuickBooks takeover entities with chart of accounts and onboarding handover memos | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
-| `month_end_close_sii_leaderboard` | 13 | 13-model, 8-provider Multi-ERP Month-End Close sealed holdout (n=105 unseen closes, 1,365 runs: Claude Fable 5.2 leads at 42.9%, median 35.2%, open-weights Kimi K3.1 Pro at 35.2% for 88% lower cost) | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
+| `month_end_close_sii_leaderboard` | 15 | 15-model, 8-provider Multi-ERP Month-End Close sealed holdout (n=105 unseen closes, 1,575 runs: Claude Fable 5.2 leads at 42.9%, GPT-6.3 Astra #2 at 41.9%, median 35.2%, open-weights Kimi K3.1 Pro 35.2% & DeepSeek V4.1 Flash 1214 31.4%) | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
 | `month_end_close_sii_teasers` | 5 | 5 zero-PII synthetic multi-ERP close teaser packs (Trades, Healthcare, Retail POS, D2C 3PL, Construction WIP) while 357 real closes stay private | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
 
 ---
