@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
-  "title": "LevelBench-100 (v5.0.0): AI Accounting, Fractional CFO & Operations Benchmark",
-  "description": "LevelBench-100 (v5.0): AI Accounting, Fractional CFO & Multi-ERP Month-End Close Benchmark (74 multi-cloud runs + 10-model SII pilot, 40 SMB case studies, 5 multi-ERP teasers, 36 AI mistakes). Non-commercial only; contact sam@levelcfo.com.",
+  "title": "LevelBench-100 (v5.1.0): AI Accounting, Fractional CFO & Operations Benchmark",
+  "description": "LevelBench (v5.1): Vendor-neutral AI Accounting & Multi-ERP Month-End Close Benchmark (13 raw models, 8 labs, 105 unseen SMB closes, 1,365 runs, 5 zero-PII synthetic teasers, 40 close cases). Non-commercial only; contact sam@levelcfo.com.",
   "creators": [
     {
       "name": "Yang, Sam",
@@ -10,7 +10,7 @@
   ],
   "license": "other-nc",
   "access_right": "open",
-  "version": "5.0.0",
+  "version": "5.1.0",
   "language": "eng",
   "keywords": [
     "ai-benchmark",

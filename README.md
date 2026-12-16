@@ -1,39 +1,49 @@
-# LevelBench-100 (v5.0.0): AI Accounting, Fractional CFO & Operations Benchmark
+# LevelBench (v5.1.0): AI Accounting & Multi-ERP Month-End Close Benchmark
 
-> **NON-COMMERCIAL EVALUATION LICENSE NOTICE**: This dataset and benchmark suite are published under the **Level Personal, Academic & Non-Commercial Evaluation License v1.0 (Commercial Use Requires License from sam@levelcfo.com)** ([full license & IP notice](https://levelcfo.com/data/benchmarks/cases/LICENSE_AND_IP_NOTICE.txt)). Free for personal operator review, individual CPA/CFO inspection, and non-commercial academic evaluation only. **Commercial AI labs, foundation model trainers, RL environment builders, data brokers, and commercial software vendors are strictly prohibited from training on, redistributing, or commercially benchmarking with these datasets or cases without a written commercial license.** For commercial licensing, model training rights, enterprise RL environments, or access to Level's expanded vault across 2,200+ SMB cleanups, contact **sam@levelcfo.com**.
-
-Release: **5.0.0**
+**Vendor-neutral evaluation of 13 raw AI models across 8 AI labs on 105 unseen, anonymized US SMB month-end closes (1,365 live runs).** Top raw model (Claude Fable 5.2) passes **42.9%** (45/105); median raw model passes **35.2%**. Free for personal, CPA, and academic evaluation ([Non-Commercial License](https://levelcfo.com/data/benchmarks/cases/LICENSE_AND_IP_NOTICE.txt) | Commercial AI model training, fine-tuning, or redistribution requires a written license: **sam@levelcfo.com**).
 
 - **Canonical Interactive Benchmark**: [https://levelcfo.com/benchmarks/agentic-accounting/](https://levelcfo.com/benchmarks/agentic-accounting/)
-- **36 Common AI Accounting, CFO & Operations Mistakes**: [https://levelcfo.com/benchmarks/agentic-accounting/ai-error-taxonomy/](https://levelcfo.com/benchmarks/agentic-accounting/ai-error-taxonomy/)
-- **40 Anonymized SMB Client Close Case Studies (.xlsx / .csv / .json)**: [https://levelcfo.com/benchmarks/agentic-accounting/smb-case-worlds/](https://levelcfo.com/benchmarks/agentic-accounting/smb-case-worlds/)
 - **Full Benchmark Deep-Dive Article**: [https://levelcfo.com/blog/levelbench-100-ai-accounting-cfo-benchmark/](https://levelcfo.com/blog/levelbench-100-ai-accounting-cfo-benchmark/)
-- **Hugging Face Dataset**: [https://huggingface.co/datasets/LevelCFO/levelbench-100](https://huggingface.co/datasets/LevelCFO/levelbench-100)
-- **Hugging Face Leaderboard Space**: [https://huggingface.co/spaces/LevelCFO/levelbench-100](https://huggingface.co/spaces/LevelCFO/levelbench-100)
+- **Hugging Face Dataset & Space**: [Dataset](https://huggingface.co/datasets/LevelCFO/levelbench-100) · [Interactive Leaderboard](https://huggingface.co/spaces/LevelCFO/levelbench-100)
 - **GitHub Repository**: [https://github.com/levelcfo/levelbench-100](https://github.com/levelcfo/levelbench-100)
-- **Published by**: [Level](https://levelcfo.com) (always-on bookkeeping, month-end close, tax, and fractional CFO service for contractors, service businesses, and ecommerce brands)
+- **Published by**: [Level](https://levelcfo.com) (AI-native accounting, month-end close, and fractional CFO firm for US SMB service businesses)
 
 ---
 
-## Executive Summary: Can AI Close Real SMB Books?
+## Headline Results: 13 Raw AI Models Across 105 Unseen SMB Month-End Closes (1,365 Runs)
 
-We evaluated **74 live multi-cloud AI model and Level Playbook arms** across **25+ foundation, fast-worker, and open-weight models** (including Google Gemini 4 Neon/Carbon/Hydrogen/Argon, GPT-6.1 Sol/Terra, GPT-6 Astra, Claude Fable 5.2 / Sonnet 5.5 / Haiku 5.5, Moonshot Kimi K3.1 Pro, Qwen 4 / Qwen 3, DeepSeek V4.1 / V3.2, GLM 5.3, MiniMax M3.1, Llama 4 Maverick, and Mistral Large 3) on **60 anonymized SMB close worlds (122 tasks, 924 binary checks)**, our **374-world RLVR vault (752 tasks, 5,923 binary checks)**, and our **Multi-ERP Month-End Close SII Pilot** (10 closed & open-weights models across 10 Gold Frontier multi-system closes, with 5 zero-PII synthetic multi-ERP teasers open and 350 real anonymized client closes held strictly private).
+| Rank | Model | Provider | Ecosystem | Strict Full-Close Pass Rate | Cost / Close | Avg Time |
+|---|---|---|---|---:|---:|---:|
+| #1 | Claude Fable 5.2 | Anthropic | Closed Frontier | **42.9%** (45/105) | $0.1423 | 23.5s |
+| T-2 | Gemini 4 Hydrogen | Google | Closed Frontier | **39.0%** (41/105) | $0.0035 | 32.9s |
+| T-2 | Gemini 4 Neon | Google | Closed Frontier | **39.0%** (41/105) | $0.0101 | 77.0s |
+| #4 | Gemini 4 Carbon | Google | Closed Frontier | **38.1%** (40/105) | $0.0172 | 101.7s |
+| T-5 | Claude Opus 5.5 | Anthropic | Closed Frontier | **36.2%** (38/105) | $0.0879 | 22.0s |
+| T-5 | GPT-6.2 Sol | OpenAI | Closed Frontier | **36.2%** (38/105) | $0.0098 | 8.0s |
+| T-7 | GPT-6.2 Astra | OpenAI | Closed Frontier | **35.2%** (37/105) | $0.0133 | 8.5s |
+| T-7 | Kimi K3.1 Pro | Moonshot AI | Open-Weights | **35.2%** (37/105) | $0.0170 | 92.7s |
+| #9 | Inkling 2 Small | Thinking Machines | Open-Weights | **27.6%** (29/105) | $0.0087 | 17.2s |
+| T-10 | Qwen 4 35B A3B | Alibaba | Open-Weights | **24.8%** (26/105) | $0.0043 | 29.3s |
+| T-10 | DeepSeek V4.1 Flash 1017 | DeepSeek | Open-Weights | **24.8%** (26/105) | $0.0023 | 28.8s |
+| #12 | DeepSeek V4.1 Flash | DeepSeek | Open-Weights | **19.0%** (20/105) | $0.0025 | 30.5s |
+| #13 | GLM 5.3 | Z.ai | Open-Weights | **6.7%** (7/105) | $0.0099 | 43.1s |
 
-### Headline Findings
+### Methodology Flow (Deterministic 3-Gate Grading)
 
-1. **Gemini 4 Carbon Sweeps #1 & #2 Unassisted Across 924 Close Checks (95.24% & 95.13%)**:
-   - **Gemini 4 Carbon (Low)** ranks #1 unassisted at **95.24%** accounting accuracy (**95.24%** strict precision, 0 formatting misses, 88.01s p50, $0.063/task), followed by **Gemini 4 Carbon (Medium)** at **95.13%**, **Gemini 4 Argon (Low)** at **94.70%**, **GPT-6.1 Sol (High)** at **93.29%**, and **GPT-6 Astra (Medium)** at **92.86%**.
-   - **Moonshot Kimi K3.1** leads open-weight models at **81.28%** raw, ahead of **Qwen 3 Next 80B** (**71.10%**), **DeepSeek V3.2** (**69.81%**), **Claude Haiku 5.5** (**66.02%**), **Llama 4 Maverick** (**62.55%**), **Mistral Large 3** (**58.12%**), and **Gemini 2.5 Flash-Lite** (**52.38%**; **Claude Sonnet 5.5** scores **73.39%** on our 25-world slice vs **93.55%** Carbon Low).
-   - **Shared `maxOutputTokens=8192` Truncation Catch**: Because Vertex AI counts internal thinking tokens inside `maxOutputTokens`, an 8,192-token cap silently truncates **21.3% (26/122)** of Carbon Medium tasks and **100%** of Carbon High tasks until raised to 65,536 tokens.
-2. **Multi-File Agentic CLI Harnesses Reach 100.0% (16/16) When Guided by Level Checklists**:
-   - Across 6 receipt-verified CLI runs on our 16-check multi-file landscaping close package, **Codex CLI (GPT-5.6 Terra)** completed all **16/16 checks (100.0%)** in **27.22s**, **Codex CLI (GPT-6.1 Sol)** in **36.46s**, and **Antigravity CLI (Gemini 4 Argon Low)** in **37.50s**.
-3. **AI + Level Playbooks (2,200+ Past Experiences) + Operator Review Reaches 100.00% Across All 5,923 Checks at $0.0039/Close**:
-   - All **25 Level Playbook arms** score **100.00%**, including **Gemini 2.5 Flash-Lite** jumping from **52.37% raw to 100.00% (5,923 / 5,923 checks, +47.63 pp lift, 417 route overrides, 131 hallucinations quarantined)** in **1.10s p50 at $0.0039/close**.
-4. **14-Portal Browser-Use Benchmark (84 Portal-Gate Trials)**:
-   - Across QuickBooks Online, BuildOps, ServiceTitan, Housecall Pro, LMN, Roofr, MarketSharp, Rippling, Gusto, Ramp, Brex, Settle, Finaloop, and Shopify:
-   - **Unassisted Vision Browser Agents** complete **41.7% (35/84)** and silently drop off-screen rows on **28.6% (24/84)** of trials.
-   - **Unassisted Playwright Scripts** complete **71.4% (60/84)** with an **11.9% (10/84)** silent row-truncation rate.
-   - **Level Browser Playbooks** achieve **100.0% (84/84)** completion and **0.0%** silent row truncation in 19.4s per portal.
+```
+Raw Multi-ERP Exports (GL, Bank, Payroll, POS/FSM, Close Notes)
+  --> Unassisted AI Model (Zero Hints, Isolated Data Room)
+  --> Deterministic 3-Gate Grader (Trial-Balance Tie-Out + Exact Polarity/Cutoff + Zero Clean-Account Mutation + Paired Abstention Verification)
+  --> Pass/Fail vs. Controller-Reviewed Ending Trial Balance (105 Unseen Sealed Holdout Closes)
+```
+
+### Illustrative Real-World Failure Patterns (From the LevelBench Error Catalog)
+
+- **False $4.26M Bank Tie-Out**: Unassisted models mark cash reconciled when no supporting bank statements are attached, instead of holding for evidence.
+- **$84K+ Misbooked Customer Deposits**: Models book upfront retainers directly to revenue instead of deferred liability, inflating EBITDA.
+- **$120K TI & R&D Misclassification**: Models expense capitalizable tenant improvements or misclassify Form 8974 R&D payroll tax credits and amortization schedules when memos are ambiguous.
+
+Public rankings above measure raw third-party models only. In client production, Level wraps AI inside deterministic reconciliation gates, missing-evidence holds, and human CPA sign-off. All 357 real anonymized client closes (186 train, 66 dev, 105 unseen sealed holdout) remain strictly private; **5 zero-PII synthetic multi-ERP sample packs (26 CSV/TXT files)** are open for inspection below.
 
 ---
 
@@ -51,8 +61,8 @@ We evaluated **74 live multi-cloud AI model and Level Playbook arms** across **2
 | `workflows` | 12 | 12 SMB QuickBooks takeover, accrual-gap, and CFO workflows (100 binary checks) | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `evaluation_dimensions` | 5 | 5 core evaluation dimensions (Exact Math, Real Accrual Cutoffs, Hold & Ask, Subledger Matching, Board Deck Governance) | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
 | `companyco_entities` | 4 | 4 anonymized SMB QuickBooks takeover entities with chart of accounts and onboarding handover memos | [Agentic Accounting Benchmark](https://levelcfo.com/benchmarks/agentic-accounting/) |
-| `month_end_close_sii_leaderboard` | 10 | 10-model, 8-provider Multi-ERP Month-End Close SII Pilot leaderboard (n=10: Gemini 4 Neon 4/10, open-weights Kimi K3.1 Pro tied Claude Fable 5.2 and Gemini 4 Carbon at 3/10 for 82% lower cost than Fable 5.2 and Carbon) | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
-| `month_end_close_sii_teasers` | 5 | 5 zero-PII synthetic multi-ERP close teaser packs (Trades, Healthcare, Retail POS, D2C 3PL, Construction WIP) while 350 real closes stay private | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
+| `month_end_close_sii_leaderboard` | 13 | 13-model, 8-provider Multi-ERP Month-End Close sealed holdout (n=105 unseen closes, 1,365 runs: Claude Fable 5.2 leads at 42.9%, median 35.2%, open-weights Kimi K3.1 Pro at 35.2% for 88% lower cost) | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
+| `month_end_close_sii_teasers` | 5 | 5 zero-PII synthetic multi-ERP close teaser packs (Trades, Healthcare, Retail POS, D2C 3PL, Construction WIP) while 357 real closes stay private | [Multi-ERP Month-End Close Suite](https://levelcfo.com/benchmarks/agentic-accounting/#month-end-close-sii) |
 
 ---
 
